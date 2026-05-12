@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        body { height: 100vh; margin: 0; overflow: hidden; display: flex; flex-direction: column; align-items: center; color: #fff; text-align: center; background: #000; }
+        .blend-bg { position: fixed; top: 0; width: 100%; height: 100%; z-index: -1; }
+        .layer { position: absolute; width: 100%; height: 33.3%; background-size: cover; background-position: center; }
+        
+        .biz-name { font-family: 'Brush Script MT', cursive; font-weight: bold; font-size: 3.5rem; margin-top: 50px; }
+        .slogan { font-style: italic; font-size: 1.2rem; text-shadow: 2px 2px 5px #000; }
+        .content-box { flex: 1; display: flex; flex-direction: column; justify-content: center; align-items: center; }
+        .qr-large { width: 150px; height: 150px; background: #fff; padding: 10px; border: 5px double #6a0dad; }
+        .services { font-style: italic; margin-top: 20px; font-weight: bold; font-size: 1.3rem; }
+        footer { font-size: 0.7rem; margin-bottom: 20px; }
+    </style>
+</head>
+<body>
+    <div class="blend-bg">
+        <div class="layer" style="top:0; background-image: url('bg1.jpg'); opacity: 0.5;"></div>
+        <div class="layer" style="top:33.3%; background-image: url('bg2.jpg'); opacity: 0.7;"></div>
+        <div class="layer" style="top:66.6%; background-image: url('bg3.jpg'); opacity: 0.5;"></div>
+    </div>
+    <div class="biz-name">Kyoto Swan</div>
+    <p class="slogan">*"Your Glow is Our Signature"*</p>
+    <div class="content-box">
+        <div class="qr-large"><img src="qrcode.png" style="width:100%"></div>
+    </div>
+    <p class="services">*Braids • Meñique • Lashes*</p>
+    <footer>© TRADEMARK 2026 KYOTO SWAN</footer>
+</body>
+</html>
